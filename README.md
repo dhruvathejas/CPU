@@ -1,2 +1,2 @@
 # CPU
-Hi i'm 8 yrs i decided to simulate a CPU on Sebastian Leu sim. This repository has those files,
+Hi i'm 8 yrs i decided to simulate a CPU on Sebastian Leu sim. This repository has those files.
